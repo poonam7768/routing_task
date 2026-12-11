@@ -1,0 +1,12 @@
+.navbar-dark{
+    .navbar-nav{
+        .nav-link{
+            color:orange
+            &.active,
+            &:hover,
+            &:focus{
+                color:orange
+            }
+        }
+    }
+}
