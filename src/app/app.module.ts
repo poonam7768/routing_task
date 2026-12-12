@@ -7,6 +7,10 @@ import { HomeDashboardComponent } from './component/home-dashboard/home-dashboar
 import { ProductDashboardComponent } from './component/product-dashboard/product-dashboard.component';
 import { NavbarComponent } from './component/navbar/navbar.component';
 import { AppRoutingModule } from './app-routing.module';
+import { FairsComponent } from './component/fairs/fairs.component';
+import { SignupComponent } from './component/signup/signup.component';
+import { ReactiveFormsModule } from '@angular/forms';
+import { DropdownDirective } from './dropdown.directive';
 
 @NgModule({
   declarations: [
@@ -14,11 +18,15 @@ import { AppRoutingModule } from './app-routing.module';
     UsreDashboardComponent,
     HomeDashboardComponent,
     ProductDashboardComponent,
-    NavbarComponent
+    NavbarComponent,
+    FairsComponent,
+    SignupComponent,
+    DropdownDirective
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    ReactiveFormsModule
   ],
   providers: [],
   bootstrap: [AppComponent]
